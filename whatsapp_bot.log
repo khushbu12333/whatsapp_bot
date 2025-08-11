@@ -1,0 +1,26 @@
+2025-08-06 11:48:47,374 - INFO - 🚀 WhatsApp Scheduler Backend Started!
+2025-08-06 11:48:52,474 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.198:5000
+2025-08-06 11:48:52,475 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-06 11:48:52,478 - INFO -  * Restarting with stat
+2025-08-06 11:48:55,110 - INFO - 🚀 WhatsApp Scheduler Backend Started!
+2025-08-06 11:48:55,166 - WARNING -  * Debugger is active!
+2025-08-06 11:48:55,191 - INFO -  * Debugger PIN: 610-591-362
+2025-08-06 11:49:08,582 - INFO - 127.0.0.1 - - [06/Aug/2025 11:49:08] "GET /api/health HTTP/1.1" 200 -
+2025-08-06 11:49:44,865 - INFO - 127.0.0.1 - - [06/Aug/2025 11:49:44] "OPTIONS /api/schedule-message HTTP/1.1" 200 -
+2025-08-06 11:56:35,662 - INFO - 127.0.0.1 - - [06/Aug/2025 11:56:35] "OPTIONS /api/scheduled-messages HTTP/1.1" 200 -
+2025-08-06 11:56:44,559 - INFO - 127.0.0.1 - - [06/Aug/2025 11:56:44] "OPTIONS /api/scheduled-messages HTTP/1.1" 200 -
+2025-08-06 11:58:31,861 - INFO - 127.0.0.1 - - [06/Aug/2025 11:58:31] "OPTIONS /api/schedule-message HTTP/1.1" 200 -
+2025-08-06 12:00:14,228 - INFO - 127.0.0.1 - - [06/Aug/2025 12:00:14] "GET /api/health HTTP/1.1" 200 -
+2025-08-06 12:00:26,788 - INFO - 127.0.0.1 - - [06/Aug/2025 12:00:26] "GET /api/health HTTP/1.1" 200 -
+2025-08-06 12:00:39,451 - INFO - 127.0.0.1 - - [06/Aug/2025 12:00:39] "GET /api/health HTTP/1.1" 200 -
+2025-08-06 12:00:39,501 - INFO - 127.0.0.1 - - [06/Aug/2025 12:00:39] "OPTIONS /api/schedule-message HTTP/1.1" 200 -
+2025-08-06 12:00:57,181 - INFO - 127.0.0.1 - - [06/Aug/2025 12:00:57] "GET /api/health HTTP/1.1" 200 -
+2025-08-06 12:01:27,155 - INFO - 127.0.0.1 - - [06/Aug/2025 12:01:27] "GET /api/health HTTP/1.1" 200 -
+2025-08-06 12:01:36,869 - INFO - 127.0.0.1 - - [06/Aug/2025 12:01:36] "[31m[1mGET /api/schedule-message HTTP/1.1[0m" 405 -
+2025-08-06 12:01:52,914 - INFO - 127.0.0.1 - - [06/Aug/2025 12:01:52] "GET /api/messages HTTP/1.1" 200 -
+2025-08-06 12:01:54,858 - INFO - 127.0.0.1 - - [06/Aug/2025 12:01:54] "GET /api/messages HTTP/1.1" 200 -
+2025-08-06 12:01:57,156 - INFO - 127.0.0.1 - - [06/Aug/2025 12:01:57] "GET /api/health HTTP/1.1" 200 -
+2025-08-06 12:02:07,638 - INFO - 127.0.0.1 - - [06/Aug/2025 12:02:07] "GET /api/test HTTP/1.1" 200 -
